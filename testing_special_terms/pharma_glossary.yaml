@@ -1,0 +1,156 @@
+# ──────────────────────────────────────────────────────────────
+# Pharmaceutical Glossary — Post-Processing Term Dictionary
+# ──────────────────────────────────────────────────────────────
+#
+# Maps incorrect / generic translations to the correct
+# pharmaceutical terms in the target language (German).
+#
+# Structure:
+#   target_language:
+#     - source: <what the STT/MT system may output>
+#       target: <what we want instead>
+#
+# Matching is case-insensitive.  The *first* matching rule wins.
+# ──────────────────────────────────────────────────────────────
+
+de:
+  # ── Active Ingredients ───────────────────────────────────────
+  - source: "paracetamol"
+    target: "Paracetamol"
+  - source: "ibuprofen"
+    target: "Ibuprofen"
+  - source: "acetylsalicylsäure"
+    target: "Acetylsalicylsäure"
+  - source: "aspirin"
+    target: "Aspirin®"
+  - source: "metformin"
+    target: "Metformin"
+  - source: "omeprazol"
+    target: "Omeprazol"
+  - source: "amoxicillin"
+    target: "Amoxicillin"
+  - source: "cetirizin"
+    target: "Cetirizin"
+  - source: "diclofenac"
+    target: "Diclofenac"
+  - source: "atorvastatin"
+    target: "Atorvastatin"
+  - source: "pantoprazol"
+    target: "Pantoprazol"
+  - source: "ramipril"
+    target: "Ramipril"
+  - source: "bisoprolol"
+    target: "Bisoprolol"
+
+  # ── Dosage Forms ────────────────────────────────────────────
+  - source: "tablette"
+    target: "Tablette"
+  - source: "kapsel"
+    target: "Kapsel"
+  - source: "dragee"
+    target: "Dragée"
+  - source: "zäpfchen"
+    target: "Zäpfchen"
+  - source: "infusion"
+    target: "Infusion"
+  - source: "injektion"
+    target: "Injektion"
+  - source: "salbe"
+    target: "Salbe"
+  - source: "tropfen"
+    target: "Tropfen"
+
+  # ── Clinical / Medical Terms ────────────────────────────────
+  - source: "pharmakokinetik"
+    target: "Pharmakokinetik"
+  - source: "pharmakodynamik"
+    target: "Pharmakodynamik"
+  - source: "bioverfügbarkeit"
+    target: "Bioverfügbarkeit"
+  - source: "halbwertszeit"
+    target: "Halbwertszeit"
+  - source: "wirkstoff"
+    target: "Wirkstoff"
+  - source: "nebenwirkung"
+    target: "Nebenwirkung"
+  - source: "kontraindikation"
+    target: "Kontraindikation"
+  - source: "wechselwirkung"
+    target: "Wechselwirkung"
+  - source: "dosierung"
+    target: "Dosierung"
+  - source: "indikation"
+    target: "Indikation"
+  - source: "plasmaspiegel"
+    target: "Plasmaspiegel"
+  - source: "metabolisierung"
+    target: "Metabolisierung"
+  - source: "renale clearance"
+    target: "Renale Clearance"
+  - source: "hepatische metabolisierung"
+    target: "Hepatische Metabolisierung"
+  - source: "cytochrom p450"
+    target: "Cytochrom P450"
+  - source: "cytochrome p450"
+    target: "Cytochrom P450"
+
+  # ── Common Mistranslations ─────────────────────────────────
+  # The MT model may produce these wrong forms:
+  - source: "Wirksamkeit Studie"
+    target: "Wirksamkeitsstudie"
+  - source: "Neben Wirkung"
+    target: "Nebenwirkung"
+  - source: "Gegen Anzeige"
+    target: "Gegenanzeige"
+  - source: "Blut Spiegel"
+    target: "Blutspiegel"
+  - source: "Plasma Spiegel"
+    target: "Plasmaspiegel"
+
+# ──────────────────────────────────────────────────────────────
+# English phrase-list terms (used by test_phrase_list.py)
+# These are fed into PhraseListGrammar to boost STT recognition.
+# ──────────────────────────────────────────────────────────────
+phrase_list_en:
+  - "pharmacokinetics"
+  - "pharmacodynamics"
+  - "bioavailability"
+  - "half-life"
+  - "clearance"
+  - "cytochrome P450"
+  - "CYP3A4"
+  - "CYP2D6"
+  - "hepatic metabolism"
+  - "renal clearance"
+  - "plasma concentration"
+  - "steady state"
+  - "area under the curve"
+  - "AUC"
+  - "Cmax"
+  - "Tmax"
+  - "therapeutic index"
+  - "adverse event"
+  - "contraindication"
+  - "drug interaction"
+  - "excipient"
+  - "active pharmaceutical ingredient"
+  - "API"
+  - "Good Manufacturing Practice"
+  - "GMP"
+  - "FDA"
+  - "EMA"
+  - "Phase III"
+  - "randomized controlled trial"
+  - "double blind"
+  - "placebo"
+  - "efficacy"
+  - "Paracetamol"
+  - "Ibuprofen"
+  - "Metformin"
+  - "Omeprazole"
+  - "Amoxicillin"
+  - "Diclofenac"
+  - "Atorvastatin"
+  - "Pantoprazole"
+  - "Ramipril"
+  - "Bisoprolol"
