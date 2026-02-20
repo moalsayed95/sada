@@ -1,0 +1,84 @@
+.latency-panel {
+  padding: 1.2rem;
+  background: var(--color-surface);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+}
+
+.latency-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  margin: 0 0 1rem;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 0.6rem;
+  border-radius: 8px;
+  background: var(--color-bg);
+}
+
+.stat-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-text);
+  font-family: "SF Mono", "Fira Code", monospace;
+}
+
+.stat-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  margin-top: 0.2rem;
+}
+
+.voice-info {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.voice-label {
+  font-weight: 600;
+}
+
+.voice-name {
+  font-family: "SF Mono", "Fira Code", monospace;
+  font-size: 0.7rem;
+}
+
+/* ── Summary ──────────────────────────────────────────── */
+
+.session-summary {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success);
+}
+
+.session-summary h4 {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-success);
+}
+
+.summary-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.75rem;
+  color: var(--color-text);
+  font-family: "SF Mono", "Fira Code", monospace;
+}

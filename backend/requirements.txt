@@ -1,0 +1,20 @@
+# LiveT v2 Backend — Dependencies
+
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+websockets>=12.0
+
+# Azure Speech SDK
+azure-cognitiveservices-speech>=1.35.0
+
+# Azure Identity (AAD auth)
+azure-identity>=1.16.0
+
+# HTTP client (token exchange)
+requests>=2.31.0
+
+# Settings / env
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.1

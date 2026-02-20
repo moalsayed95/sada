@@ -1,0 +1,47 @@
+.language-selector {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.language-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.language-field label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+
+.language-field select {
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.95rem;
+  min-width: 180px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.language-field select:hover:not(:disabled) {
+  border-color: var(--color-primary);
+}
+
+.language-field select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.language-arrow {
+  font-size: 1.4rem;
+  color: var(--color-text-muted);
+  padding-bottom: 0.5rem;
+}
