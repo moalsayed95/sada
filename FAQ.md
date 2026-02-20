@@ -1,6 +1,5 @@
 # LiveT v2 — FAQ: Pharmaceutical Terminology & Data Handling
-
-Prepared for customer demo discussions. Covers customisation of pharmaceutical terms, model capabilities, and data residency.
+Covers customisation of pharmaceutical terms, model capabilities, and data residency.
 
 ---
 
